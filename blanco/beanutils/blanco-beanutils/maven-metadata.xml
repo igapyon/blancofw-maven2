@@ -3,10 +3,11 @@
   <groupId>blanco.beanutils</groupId>
   <artifactId>blanco-beanutils</artifactId>
   <versioning>
-    <release>1.0.1</release>
+    <release>1.1.2</release>
     <versions>
       <version>1.0.1</version>
+      <version>1.1.2</version>
     </versions>
-    <lastUpdated>20161225095845</lastUpdated>
+    <lastUpdated>20261207230959</lastUpdated>
   </versioning>
 </metadata>
